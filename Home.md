@@ -1,6 +1,6 @@
 Welcome to the krestiki-github wiki!
 
-todo пока тут 
+# TODO/бэклог пока тут 
 - Makefile
 
 
